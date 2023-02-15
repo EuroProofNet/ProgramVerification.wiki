@@ -22,6 +22,6 @@ See [list of systems](https://github.com/EuroProofNet/ProgramVerification/wiki/L
 
 See [list of formats](https://github.com/EuroProofNet/ProgramVerification/wiki/List-of-formats) (**TODO: to page List-of-formats**).
 
-License
+## License
 
 Creative Commons License The contents of this repository are licensed under a [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/). Please observe the respective author(s) of the individual page(s).
