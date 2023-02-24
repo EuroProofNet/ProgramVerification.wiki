@@ -1,4 +1,3 @@
-# MySystem
 Short description of MySystem.
 ## What inputs are supported?
 
