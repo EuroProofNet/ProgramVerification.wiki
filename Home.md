@@ -15,11 +15,7 @@ Please see [How to contribute](https://github.com/EuroProofNet/ProgramVerificati
 
 ## Systems
 
-See [list of systems](https://github.com/EuroProofNet/ProgramVerification/wiki/List-of-systems) (**TODO: to page List-of-systems**).
-
-## Input/Proof Formats
-
-See [list of formats](https://github.com/EuroProofNet/ProgramVerification/wiki/List-of-formats) (**TODO: to page List-of-formats**).
+See [list of systems](https://github.com/EuroProofNet/ProgramVerification/wiki/List-of-systems).
 
 ## License
 
