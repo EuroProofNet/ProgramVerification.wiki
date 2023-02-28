@@ -9,7 +9,7 @@ If you want to add your (or your team's) prover or solver to the inventory wiki,
 * Copy/paste [the template](https://github.com/EuroProofNet/ProgramVerification/wiki/System-Template) to your new page.
 * Fill in the information as asked from the template.
 * For the input/output format ....
-> * If the system is using a standard format that is already listed in the [list of formats](https://github.com/EuroProofNet/ProgramVerification /wiki/List-of-formats), please give the link to the respective format. Please indicate derogations and/or extensions of the standard.
+> * If the system is using a standard format that is already listed in the [list of formats](https://github.com/EuroProofNet/ProgramVerification/wiki/List-of-formats), please give the link to the respective format. Please indicate derogations and/or extensions of the standard.
 > * If the system is using a standard format that is not yet listed in the [list of formats](https://github.com/EuroProofNet/ProgramVerification/wiki/List-of-formats), please add a short description of the format there (see below) and add its link to your system's description. Please indicate derogations and/or extensions of the standard.
 > * If the system is using a system-specific format, please describe it carefully.
 * Add the system to the table of systems on the [list of systems](https://github.com/EuroProofNet/ProgramVerification/wiki/List-of-systems) page, if not already present.
