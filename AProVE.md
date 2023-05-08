@@ -32,10 +32,10 @@ Dependency Pair framework, polynomial interpretations, ranking functions, ...
 ## What external tools are used? (e.g., compilers, SMT solvers)
 
 * SAT solvers: MiniSat, SAT4J
-* SMT solvers: Z3, Yices
+* SMT solvers: Z3, Yices, SMTInterpol
 * Compilers: clang (for the step from C to LLVM IR)
-* Termination backend: T2 (for Integer Transition Systems with restricted initial states)
-* Complexity analysis backends: KoAT, CoFloCo (for Integer Transition Systems)
+* Termination backend: T2 (for Integer Transition Systems with restricted initial states), LoAT (for non-termination of Integer Transition Systems)
+* Complexity analysis backends: KoAT (upper bounds for Integer Transition Systems), CoFloCo (upper bounds for Integer Transition Systems), LoAT (lower bounds for Integer Transition Systems)
 
 ## What is the tool’s URL?
 
