@@ -7,7 +7,7 @@ Assertions can be added using the full expressivenes of first-order logic in SMT
 
 ## What properties can be verified?
 
-partial correctness with respect to a user supplied specification
+Rapid can verify the partial correctness of a program with respect to a user supplied specification
 
 ## What are the tool’s main techniques for the supported (input, property) pairs?
 
