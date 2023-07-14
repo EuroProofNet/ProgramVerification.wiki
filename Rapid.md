@@ -3,7 +3,7 @@ Rapid is a program verifier that works by taking the program's axiomatic semanti
 ## What inputs are supported?
 
 Rapid currently takes as inputs programs in a simple language While.
-Assertions can be added using the full expressivenes of first-order logic via SMT-LIB. 
+Assertions can be added using the full expressivenes of first-order logic in SMT-LIB syntax. 
 
 ## What properties can be verified?
 
