@@ -1,4 +1,4 @@
-Rapid is a program verifier based on taking the program's axiomatic semantics expressed in first-order logic and using them to prove partial correctness.
+Rapid is a program verifier that works by taking the program's axiomatic semantics expressed in first-order logic and using it to prove partial correctness with respect to a user supplied specification.
 
 ## What inputs are supported?
 
