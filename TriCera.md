@@ -17,7 +17,7 @@ Implicitly, TriCera attempts to verify several memory-safety properties:
 TriCera was recently extended [3] to support more expressive properties: `sum`, `max`, `min` and univeral / existential properties over arrays. This work is not on the main branch of TriCera yet; however support is planned.
 
 ## What are the tool’s main techniques for the supported (input, property) pairs?
-TriCera translates (input, property) pairs into a set of Constrained Horn Clauses (CHCs). The output is then processed and solved by a CHC solver, such as [Eldarica](https://github.com/uuverifiers/eldarica/) [4] or Spacer. These CHC solvers, when they do not time out, return either sat / unsat accompanied by either a _solution_ or a _counterexample_. A solution contains all program invariants, and a counterexample is a trace through the program leading to the violated property (i.e., assertion).
+TriCera translates (input, property) pairs into a set of Constrained Horn Clauses (CHCs). The output is then processed and solved by a CHC solver, such as [Eldarica](https://github.com/uuverifiers/eldarica/) [4] or Spacer [5]. These CHC solvers, when they do not time out, return either sat / unsat accompanied by either a _solution_ or a _counterexample_. A solution contains all program invariants, and a counterexample is a trace through the program leading to the violated property (i.e., assertion).
 
 The CHCs produced by TriCera can be printed in the standard SMT-LIB format, or in Prolog.
 
