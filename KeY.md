@@ -30,6 +30,7 @@ In case the specification is not valid, Z3 can also be used to obtain counterexa
 ## What is the tool’s URL?
 * https://www.key-project.org/ (for documentation and information)
 * https://github.com/KeYProject/key (for the released binaries, development, issue reporting, and discussions)
+
 KeY is written in Java, the jar file can be directly downloaded and executed (assuming Java 11 or newer is installed).
 
 ## Example(s)
