@@ -1,6 +1,4 @@
-If you want to add your (or your team's) tool to the inventory Wiki, please carefully follow the below steps. This guide aims at helping to have a uniform presentation of the different systems. Each entry will be checked by the editors.
-
-**Access to editing the Wiki**: Please contact one of the editors via-email to get access (please provide your GitHub user account name). If no GitHub account is available, the contribution can be send via e-mail to the editors (e.g., in Mardown or MediaWiki syntax). 
+If you want to add your (or your team's) tool to the inventory Wiki, please carefully follow the below steps. This guide aims at helping to have a uniform presentation of the different systems.
 
 ## How to contribute tools
 
