@@ -1,12 +1,10 @@
-If you want to add your (or your team's) tool to the inventory Wiki, please carefully follow the below steps. This guide aims at helping to have a uniform presentation of the different systems.
+If you want to add your (or your team's) tool to the inventory Wiki, 
+please carefully follow the below steps. 
+This guide aims at helping to have a uniform presentation of the different tools.
 
 ## How to contribute tools
 
-1. Add a new page to the Wiki, the name of that page needs to be in the format `System <system name>` <br> where `<system name>` is the name of your system.
-2. Copy/paste [[the template|System-Template]] to your new page.
-3. Fill in the information as asked from the template.
-4. Add the system to the table of tools on the [[list of systems|List-of-systems]] page, if not already present.
-
-## How to report errors etc.
-
-If you spot any errors in the wiki, please [create an issue](https://github.com/EuroProofNet/ProgramVerification/issues) via the repository's ticket system.
+1. Add a new page to the Wiki, the name of that page needs to be in the format `<tool name>` where `<system name>` is the name of your system.
+2. Copy/paste [[the template|MySystem]] to your new page.
+3. Fill in the information as asked from the template. It can be usefull to check the information provided by the already listed tools.
+4. Add the tool to the table of tools on the [[list of systems|List-of-tools]] page, if not already present.

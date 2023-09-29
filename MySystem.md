@@ -1,4 +1,4 @@
-Short description of MySystem.
+Short description of MyTool.
 ## What inputs are supported?
 
 ## For which programming languages has it support?
