@@ -13,9 +13,9 @@ The inventory of software verification tools is open, freely accessible, and com
 
 Please see [How to contribute](https://github.com/EuroProofNet/ProgramVerification/wiki/How-to-contribute) for step-by-step instructions.
 
-## Systems
+## Tools
 
-See [list of systems](https://github.com/EuroProofNet/ProgramVerification/wiki/List-of-systems).
+See [list of tools](https://github.com/EuroProofNet/ProgramVerification/wiki/List-of-systems).
 
 ## License
 
