@@ -1,11 +1,11 @@
 # EuroProofNet ProgramVerification Wiki!
-[EuroProofNet](https://europroofnet.github.io/) is the European research network on digital proofs. EuroProofNet aims at boosting the interoperability and usability of proof systems. EuroProofNet is a [COST action](https://www.cost.eu/) started on November 2021 gathering more than 300 researchers from more than 40 different countries.
+[EuroProofNet](https://europroofnet.github.io/) is the European research network on digital proofs. EuroProofNet aims at boosting the interoperability and usability of proof systems. EuroProofNet is a [COST action](https://www.cost.eu/) started on November 2021.
 
 The aim of [working group 3 (WG 3)](https://europroofnet.github.io/wg3/) is twofold:
 - to lower the computational complexity and increase expressiveness of techniques for the verification of program correctness,
 - to strengthen synergies and interoperability between different proof systems to combine the benefits of the different methodologies underlying the proof systems to facilitate formal verification of both software and mathematics.
 
-The main purpose of this wiki is to provide an inventory of software verification tools (**TODO: to add more info here**).
+The main purpose of this wiki is to provide an inventory of software verification tools.
 
 ## Contributing
 
