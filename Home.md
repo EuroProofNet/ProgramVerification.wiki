@@ -15,7 +15,7 @@ Please see [How to contribute](https://github.com/EuroProofNet/ProgramVerificati
 
 ## Tools
 
-See [list of tools](https://github.com/EuroProofNet/ProgramVerification/wiki/List-of-systems).
+See [[list of systems|List-of-tools]].
 
 ## License
 
