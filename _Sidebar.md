@@ -1,1 +1,1 @@
-[[list of systems|List-of-tools]]
+[[list of tools|List-of-tools]]
