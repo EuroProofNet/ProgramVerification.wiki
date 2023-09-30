@@ -7,4 +7,4 @@ This guide aims at helping to have a uniform presentation of the different tools
 1. Add a new page to the Wiki, the name of that page needs to be in the format `<tool name>` where `<system name>` is the name of your system.
 2. Copy/paste [[the template|MySystem]] to your new page.
 3. Fill in the information as asked from the template. It can be usefull to check the information provided by the already listed tools.
-4. Add the tool to the table of tools on the [[list of systems|List-of-tools]] page, if not already present.
+4. Add the tool to the table of tools on the [[list of tools|List-of-tools]] page, if not already present.
