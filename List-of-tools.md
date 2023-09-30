@@ -1,8 +1,9 @@
 # List of tools
-The following table contains all tools that are known to the EuroProofNet Program Verification inventory. It contains the tools competing in:
-- [SV-COMP](https://sv-comp.sosy-lab.org) 
-- [Termination competition](https://termination-portal.org/wiki/Termination_Portal)
-- [to be updated]
+The following table contains all tools that are known to the EuroProofNet Program Verification inventory. It contains:
+- tools competing in [SV-COMP](https://sv-comp.sosy-lab.org) 
+- tools competing in [Termination competition](https://termination-portal.org/wiki/Termination_Portal)
+- tools analyzing the termination and complexity bounds (as a special case of termination)
+- TBU
 
 Please click on the prover name for its detailed profile (if available) or [contribute with yours](https://github.com/EuroProofNet/ProgramVerification/wiki/How-to-contribute).
 ## Maintained tools
