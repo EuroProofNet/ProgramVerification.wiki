@@ -2,9 +2,7 @@ NTI (Non-Termination Inference) is a tool that can be used for automated non-ter
 
 ## What inputs are supported?
 
-NTI accepts the input formats for Term Rewrite Systems (XML and old TRS format) and Logic Programs, as specified in [TPDB](https://termination-portal.org/wiki/TPDB).
-
-## For which programming languages has it support?
+NTI accepts the input formats for Term/String Rewrite Systems (XML and old format) as specified in [TPDB](https://termination-portal.org/wiki/TPDB). It also accepts the input format for Logic Programs as specified in the [termination portal](https://termination-portal.org/wiki/Logic_Programming).
 
 ## What properties can be verified?
 
@@ -24,6 +22,9 @@ None.
 
 See the [Termination Problem DataBase (TPDB)](https://termination-portal.org/wiki/TPDB).
 
-## Other relevant information
-
 ## References
+
+- [[Payet & Mesnard, TOPLAS'06]](http://lim.univ-reunion.fr/staff/epayet/Research/Resources/toplas06.pdf)
+- [[Payet, TCS'08]](http://lim.univ-reunion.fr/staff/epayet/Research/Resources/tcs08.pdf),
+- [[Payet, LOPSTR'18]](http://arxiv.org/abs/1808.05065) and
+- [[Payet, JAR]](https://arxiv.org/abs/2312.13949)
