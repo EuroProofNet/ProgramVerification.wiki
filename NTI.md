@@ -26,5 +26,5 @@ See the [Termination Problem DataBase (TPDB)](https://termination-portal.org/wik
 
 - [[Payet & Mesnard, TOPLAS'06]](http://lim.univ-reunion.fr/staff/epayet/Research/Resources/toplas06.pdf)
 - [[Payet, TCS'08]](http://lim.univ-reunion.fr/staff/epayet/Research/Resources/tcs08.pdf),
-- [[Payet, LOPSTR'18]](http://arxiv.org/abs/1808.05065) and
-- [[Payet, JAR]](https://arxiv.org/abs/2312.13949)
+- [[Payet, LOPSTR'18]](http://arxiv.org/abs/1808.05065)
+- [[Payet, accepted in Journal of Automated Reasoning, December 2023]](https://arxiv.org/abs/2312.13949)
