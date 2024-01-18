@@ -8,8 +8,6 @@ NTI accepts the input formats for Term/String Rewrite Systems (XML and old forma
 
 Termination and non-termination.
 
-## What are the tool’s main techniques for the supported (input, property) pairs?
-
 ## What external tools are used? (e.g., compilers, SMT solvers)
 
 None.
