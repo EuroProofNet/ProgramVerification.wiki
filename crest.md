@@ -13,7 +13,7 @@ Short description of MyTool.
 
 ## What external tools are used? (e.g., compilers, SMT solvers)
 
-SMT solvers: [Z3](https://www.microsoft.com/en-us/research/project/z3-3/) (default), CVC5 or Yices2
+SMT solvers: [Z3](https://www.microsoft.com/en-us/research/project/z3-3/) (default), [CVC5](https://cvc5.github.io/) or [Yices2](https://yices.csl.sri.com/)
 
 ## What is the tool’s URL?
 
