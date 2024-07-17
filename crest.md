@@ -9,7 +9,7 @@ A more liberal version of the [ARI LCTRS format](https://project-coco.uibk.ac.at
 
 ## What are the tool’s main techniques for the supported (input, property) pairs?
 
-[http://cl-informatik.uibk.ac.at/software/crest/](http://cl-informatik.uibk.ac.at/software/crest/)
+
 
 ## What external tools are used? (e.g., compilers, SMT solvers)
 
@@ -17,9 +17,13 @@ SMT solvers: [Z3](https://www.microsoft.com/en-us/research/project/z3-3/) (defau
 
 ## What is the tool’s URL?
 
+[http://cl-informatik.uibk.ac.at/software/crest/](http://cl-informatik.uibk.ac.at/software/crest/)
+
 ## Example(s)
 
-## Other relevant information
+The [ARI database](https://ari-cops.uibk.ac.at/ARI/) consists of hundreds of different (LC)TRSs 
+of which currently more than 100 [LCTRS examples](https://ari-cops.uibk.ac.at/ARI/?m=problems&d=ARI&q=lctrs)
+are present.
 
 ## References
 
