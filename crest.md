@@ -9,8 +9,8 @@ A more liberal version of the [ARI LCTRS format](https://project-coco.uibk.ac.at
 
 ## What are the tool’s main techniques for the supported (input, property) pairs?
 
-confluence analysis: different methods on closure of (parallel) critical pairs and based on the Knuth-Bendix criterion.
-termination analysis: DP framework, value criterion, constrained reduction order, some (experimental) interpretation methods.
+* confluence analysis: different methods on closure of (parallel) critical pairs and based on the Knuth-Bendix criterion.
+* termination analysis: DP framework, value criterion, constrained reduction order, some (experimental) interpretation methods.
 
 ## What external tools are used? (e.g., compilers, SMT solvers)
 
