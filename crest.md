@@ -22,3 +22,14 @@ SMT solvers: [Z3](https://www.microsoft.com/en-us/research/project/z3-3/) (defau
 ## Other relevant information
 
 ## References
+
+* Jonas Schöpf, Fabian Mitterwallner, Aart Middeldorp<br>
+Confluence for Logically Constrained Rewrite Systems Revisited<br>
+*In Proceedings of the 12th International Joint Conference on Automated Reasoning (IJCAR 2024)*, LNCS (LNAI) 14740, pp. 298 – 316, 2024.
+[DOI](https://doi.org/10.1007/978-3-031-63501-4_16)
+
+* Jonas Schöpf, Aart Middeldorp<br>
+Confluence Criteria for Logically Constrained Rewrite Systems<br>
+*In Proceedings of the 29th International Conference on Automated Deduction (CADE-29 2023)*, LNCS (LNAI) 14132, pp. 474 – 490, 2023.
+[DOI](https://doi.org/10.1007/978-3-031-38499-8_27)
+
