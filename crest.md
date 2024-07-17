@@ -1,4 +1,10 @@
-Short description of MyTool.
+The Constrained REwriting Software Tool (crest, for short) is an open-source tool to automatically analyze
+LCTRSs. It is written in Haskell and developed at the University of Innsbruck at the [Computational Logic](http://cl-informatik.uibk.ac.at/) research group as part of the [ARI project](https://ari-informatik.uibk.ac.at/).
+
+The aim is to provide a tool which analyzes LCTRSs with respect to a given property in an automatic and efficient 
+way. Currently it supports (non-)confluence and (non-)termination analysis, however, extensions for the future are 
+already planned.
+
 ## What inputs are supported?
 
 A more liberal version of the [ARI LCTRS format](https://project-coco.uibk.ac.at/ARI/lctrs.php).
@@ -14,7 +20,7 @@ A more liberal version of the [ARI LCTRS format](https://project-coco.uibk.ac.at
 
 ## What external tools are used? (e.g., compilers, SMT solvers)
 
-SMT solvers: [Z3](https://www.microsoft.com/en-us/research/project/z3-3/) (default), [CVC5](https://cvc5.github.io/) or [Yices2](https://yices.csl.sri.com/)
+* SMT solvers: [Z3](https://www.microsoft.com/en-us/research/project/z3-3/) (default), [CVC5](https://cvc5.github.io/) or [Yices2](https://yices.csl.sri.com/)
 
 ## What is the tool’s URL?
 
