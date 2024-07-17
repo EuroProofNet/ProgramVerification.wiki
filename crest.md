@@ -1,7 +1,7 @@
 Short description of MyTool.
 ## What inputs are supported?
 
-## For which programming languages has it support?
+A more liberal version of the [ARI LCTRS format](https://project-coco.uibk.ac.at/ARI/lctrs.php).
 
 ## What properties can be verified?
 
