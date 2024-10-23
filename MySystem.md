@@ -1,18 +1,18 @@
 Short description of MyTool.
-## What inputs are supported?
+### What inputs are supported?
 
-## For which programming languages has it support?
+### For which programming languages has it support?
 
-## What properties can be verified?
+### What properties can be verified?
 
-## What are the tool’s main techniques for the supported (input, property) pairs?
+### What are the tool’s main techniques for the supported (input, property) pairs?
 
-## What external tools are used? (e.g., compilers, SMT solvers)
+### What external tools are used? (e.g., compilers, SMT solvers)
 
-## What is the tool’s URL?
+### What is the tool’s URL?
 
-## Example(s)
+### Example(s)
 
-## Other relevant information
+### Other relevant information
 
-## References
+### References
