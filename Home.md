@@ -5,17 +5,21 @@ The aim of [working group 3 (WG 3)](https://europroofnet.github.io/wg3/) is twof
 - to lower the computational complexity and increase expressiveness of techniques for the verification of program correctness,
 - to strengthen synergies and interoperability between different proof systems to combine the benefits of the different methodologies underlying the proof systems to facilitate formal verification of both software and mathematics.
 
-The main purpose of this wiki is to provide an inventory of software verification tools.
+The main purpose of this wiki is to create a common space for collecting software verification tools and verification challenges.
 
 ## Contributing
 
-The inventory of software verification tools is open, freely accessible, and community-driven. For its build-up we depend on contributions from everybody building or using software verification tools, input and output formats, or related tools. Please help to complete the inventory.
+The inventory is open, freely accessible, and community-driven. For its build-up we depend on contributions from everybody building or using software verification tools, input and output formats, or related tools. Please help to complete the inventory.
 
 Please see [How to contribute](https://github.com/EuroProofNet/ProgramVerification/wiki/How-to-contribute) for step-by-step instructions.
 
-## Tools
+## Verification Tools
 
 See [[list of tools|List-of-tools]].
+
+## Verification Challenges
+
+See [[list of challenges|List-of-challenges]].
 
 ## License
 
