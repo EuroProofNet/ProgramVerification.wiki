@@ -8,5 +8,5 @@ This guide aims at helping to have a uniform presentation of the different tools
 2. Copy/paste the template to your new page: 
 * [[the tool template|MySystem]] 
 * [[the challenge template|MyChallenge]]
-3. Fill in the information as asked from the template. It can be usefull to check the information provided by the [[already listed tools|List-of-tools]].
+3. Fill in the information as asked from the template. It can be useful to check the information provided by the [[already listed tools|List-of-tools]].
 4. Add the tool to the table of tools on the [[list of tools|List-of-tools]] page, if not already present.
