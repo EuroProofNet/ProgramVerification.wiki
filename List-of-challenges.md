@@ -5,5 +5,6 @@ Please click on the challenge name for its detailed profile (if available) or [c
 ## Challenges
 | Name                                                                         | Team / Community            | Key aspects                                                                    | Status|
 |------------------------------------------------------------------------------| -----------             |--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------| ------- |
-|     |   |                                                                                                                                                                                                                                                                                                                                                                               | In progress |
-|     |   |  | Identified |
+| [Attested TLS](https://github.com/EuroProofNet/ProgramVerification/wiki/AttestedTLS)    | IETF, IRTF, CCC, GA4GH, GENXT, ...  | Symbolic security analysis | Identified |
+|     |   |                                                                                                                                                                                                                                                                                                                                                                          | In progress |
+
