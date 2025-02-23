@@ -1,7 +1,7 @@
 # Formal Verification of Attested TLS for Confidential Computing
 
 ### Short description of the challenge
-* Formally specify and verify the protocols combining TLS and remote attestation for Confidential Computing use cases
+* Formally specify and verify the protocols combining [TLS 1.3](https://www.rfc-editor.org/rfc/rfc8446.html) and remote attestation for Confidential Computing use cases
 
 ### Research team/s involved (or communities)
 * [IRTF UFMRG](https://datatracker.ietf.org/group/ufmrg/about/)
@@ -14,20 +14,28 @@
 * Team Lead: [Muhammad Usama Sardar](https://tu-dresden.de/ing/informatik/sya/se/die-professur/beschaeftigte/muhammad-usama-sardar)
 
 ### Main issues / open problems related to the challenge
-The main challenge is the extraction of the attestation protocol to be formalized, as all the vendors (including Intel, Arm, AMD and IBM) describe the attestation protocols informally. 
-- Challenge 1: Incomplete specs (e.g., see [here](https://community.intel.com/t5/Intel-Software-Guard-Extensions/Missing-specification-documents-for-TDX/m-p/1527218))
-- Challenge 2: Vague and outdated specs (e.g., see [here](https://community.intel.com/t5/Intel-Software-Guard-Extensions/index-1-in-tdxtcbcomponents/m-p/1520194))
+The main challenge is the extraction of the attested TLS protocol to be formalized, as all the vendors (including Intel, Arm, AMD and IBM) describe the protocols informally. The main issue is that the protocols are either unspecified (leading to security through _obscurity_), or if specified, they fall in at least one of the following: 
+- Issue 1: Incomplete specs (e.g., see [here](https://community.intel.com/t5/Intel-Software-Guard-Extensions/Missing-specification-documents-for-TDX/m-p/1527218))
+- Issue 2: Vague and outdated specs (e.g., see [here](https://community.intel.com/t5/Intel-Software-Guard-Extensions/index-1-in-tdxtcbcomponents/m-p/1520194))
+
+_Open problems_: 
+1. What is the "long-term identity" of Virtual Machine (VM)-based TEEs? Which entity provisions (and signs) this "long-term identity"? How is that provisioning entity trusted? 
+2. How is Long-Term Key (LTK) injected in the workload in the first place?
+3. How to *augment* authentication with attestation rather than *replacing* authentication with attestation? 
+4. What does "freshness" mean for highly dynamic and long-lived workloads?
+5. How to verify the Verifier?
 
 ### Techniques and technologies related to the challenge
 - Symbolic security analysis 
-- Remote attestation
+- Architecturally-defined attestation
 - TLS 1.3
 - Confidential Computing
 
 ### Example(s)
 
 ### Other relevant information (external links, references, etc.)
-* Paper on [Attested TLS](https://www.researchgate.net/publication/385384309_Towards_Validation_of_TLS_13_Formal_Model_and_Vulnerabilities_in_Intel's_RA-TLS_Protocol)
-* Paper on [Attestation in Arm CCA and Intel TDX](https://www.researchgate.net/publication/375592777_Formal_Specification_and_Verification_of_Architecturally-defined_Attestation_Mechanisms_in_Arm_CCA_and_Intel_TDX)
+* Papers
+  * [Attested TLS](https://www.researchgate.net/publication/385384309_Towards_Validation_of_TLS_13_Formal_Model_and_Vulnerabilities_in_Intel's_RA-TLS_Protocol)
+  * [Attestation in Arm CCA and Intel TDX](https://www.researchgate.net/publication/375592777_Formal_Specification_and_Verification_of_Architecturally-defined_Attestation_Mechanisms_in_Arm_CCA_and_Intel_TDX)
 * [Code](https://github.com/CCC-Attestation/formal-spec-TEE)
-* [New project](https://github.com/CCC-Attestation/formal-spec-KBS)
+* [Some recent slides, videos etc.](https://github.com/CCC-Attestation/formal-spec-KBS?tab=readme-ov-file#upcoming-and-recent-talks-and-research-visits)
