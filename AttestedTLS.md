@@ -38,4 +38,9 @@ _Open problems_:
   * [Attested TLS](https://www.researchgate.net/publication/385384309_Towards_Validation_of_TLS_13_Formal_Model_and_Vulnerabilities_in_Intel's_RA-TLS_Protocol)
   * [Attestation in Arm CCA and Intel TDX](https://www.researchgate.net/publication/375592777_Formal_Specification_and_Verification_of_Architecturally-defined_Attestation_Mechanisms_in_Arm_CCA_and_Intel_TDX)
 * [Code](https://github.com/CCC-Attestation/formal-spec-TEE)
+* Internet-Drafts
+  * [TLS-attest](https://datatracker.ietf.org/doc/draft-fossati-tls-attestation/)
+  * [Using exported authenticators](https://hannestschofenig.github.io/exported-attestation/draft-fossati-rats-exported-attestation.html) (to be submitted)
+* [Description](https://mailarchive.ietf.org/arch/msg/tls/Jx_yPoYWMIKaqXmPsytKZBDq23o/) of discovered impersonation attacks
+* [Recent tutorial](https://www.researchgate.net/publication/385587687_Presentation_Interactive_Tutorial_Attested_TLS_and_Formalization) at IETF 121
 * [Some recent slides, videos etc.](https://github.com/CCC-Attestation/formal-spec-KBS?tab=readme-ov-file#upcoming-and-recent-talks-and-research-visits)
