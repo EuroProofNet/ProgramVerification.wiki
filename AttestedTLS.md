@@ -7,6 +7,7 @@
 * [IRTF UFMRG](https://datatracker.ietf.org/group/ufmrg/about/)
 * [IETF RATS](https://datatracker.ietf.org/wg/rats/about/)
 * [IETF TLS](https://datatracker.ietf.org/wg/tls/about/)
+* [IETF WIMSE](https://datatracker.ietf.org/wg/wimse/about/)
 * [CCC Attestation SIG](https://github.com/CCC-Attestation)
 * Data Security Work Stream (DSWS) at [The Global Alliance for Genomics and Health](https://www.ga4gh.org/)
 * [GENXT](https://www.genxt.network/)
@@ -18,9 +19,11 @@ The main challenge is the extraction of the attested TLS protocol to be formaliz
 - Issue 1: Incomplete specs (e.g., see [here](https://community.intel.com/t5/Intel-Software-Guard-Extensions/Missing-specification-documents-for-TDX/m-p/1527218))
 - Issue 2: Vague and outdated specs (e.g., see [here](https://community.intel.com/t5/Intel-Software-Guard-Extensions/index-1-in-tdxtcbcomponents/m-p/1520194))
 
-_Open problems_: 
-1. What is the "long-term identity" of Virtual Machine (VM)-based TEEs? Which entity provisions (and signs) this "long-term identity"? How is that provisioning entity trusted? 
-2. How is Long-Term Key (LTK) injected in the workload in the first place?
+#### Open problems 
+Confidential Computing (CC) workload may refer to, for example, a container in Virtual Machine (VM)-based Trusted Execution Environments (TEEs).
+
+1. What is the "long-term identity" of the CC workload? How is "long-term identity" assigned to the CC workload? Which entity supplies this "long-term identity"? How is that Identity Supplier trusted? 
+2. How is CA-certified Long-Term Key (LTK) injected in the Confidential Computing workload in the first place?
 3. How to *augment* authentication with attestation rather than *replacing* authentication with attestation? 
 4. What does "freshness" mean for highly dynamic and long-lived workloads?
 5. How to verify the Verifier?
