@@ -42,8 +42,8 @@ Confidential Computing (CC) workload may refer to, for example, a container in V
   * [Attestation in Arm CCA and Intel TDX](https://www.researchgate.net/publication/375592777_Formal_Specification_and_Verification_of_Architecturally-defined_Attestation_Mechanisms_in_Arm_CCA_and_Intel_TDX)
 * [Code](https://github.com/CCC-Attestation/formal-spec-TEE)
 * Internet-Drafts
-  * [TLS-attest](https://datatracker.ietf.org/doc/draft-fossati-tls-attestation/)
-  * [Using exported authenticators](https://datatracker.ietf.org/doc/draft-fossati-tls-exported-attestation/)
+  * [TLS-attest](https://datatracker.ietf.org/doc/draft-fossati-tls-attestation/) ([Latest editor's version](https://tls-attestation.github.io/draft-tls-attestation/draft-fossati-tls-attestation.html))
+  * [Using exported authenticators](https://datatracker.ietf.org/doc/draft-fossati-tls-exported-attestation/) ([Latest editor's version](https://tls-attestation.github.io/exported-attestation/draft-fossati-tls-exported-attestation.html))
 * [Description](https://mailarchive.ietf.org/arch/msg/tls/Jx_yPoYWMIKaqXmPsytKZBDq23o/) of discovered impersonation attacks
-* [Recent tutorial](https://www.researchgate.net/publication/385587687_Presentation_Interactive_Tutorial_Attested_TLS_and_Formalization) at IETF 121
+* [Recent tutorial](https://www.researchgate.net/publication/390121641_Presentation_Attested_TLS_Fundamentals) at IETF 122
 * [Some recent slides, videos etc.](https://github.com/CCC-Attestation/formal-spec-KBS?tab=readme-ov-file#upcoming-and-recent-talks-and-research-visits)
