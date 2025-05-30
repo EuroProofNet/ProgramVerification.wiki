@@ -23,10 +23,11 @@ The main challenge is the extraction of the attested TLS protocol to be formaliz
 Confidential Computing (CC) workload may refer to, for example, a container in Virtual Machine (VM)-based Trusted Execution Environments (TEEs).
 
 1. What is the "long-term identity" of the CC workload? How is "long-term identity" assigned to the CC workload? Which entity supplies this "long-term identity"? How is that Identity Supplier trusted? 
-2. How is CA-certified Long-Term Key (LTK) injected in the Confidential Computing workload in the first place?
-3. How to *augment* authentication with attestation rather than *replacing* authentication with attestation? 
-4. What does "freshness" mean for highly dynamic and long-lived workloads?
-5. How to verify the Verifier?
+2. How is CA-certified Long-Term Key (LTK) injected in the Confidential Computing workload in the first place? Which entity generates the LTK and how is that entity trusted?
+3. Can CSP _really_ be out of TCB?
+4. How to *augment* authentication with attestation rather than *replacing* authentication with attestation? 
+5. What does "freshness" mean for highly dynamic and long-lived workloads?
+6. How to verify the Verifier?
 
 ### Techniques and technologies related to the challenge
 - Symbolic security analysis 
