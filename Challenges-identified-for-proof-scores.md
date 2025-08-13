@@ -29,7 +29,7 @@ We have identified the following enhancements:
 - Automatizing lemma discovery and proofs. [Sledgehammer](https://isabelle.in.tum.de/library/HOL/HOL/Sledgehammer.html) for Isabelle/HOL and [CiMPG+](https://github.com/ariesco/CafeInMaude) for proof scores are tools in this direction.
 - IDE and Graphical User Interface support. As modern programming languages have their own IDE, theorem provers will also benefit from this kind of technology.
 - Application to New Protocols. As technology evolves, theorem proving must also prove their usefulness dealing with new protocols.
-- 
+- Artificial intelligence support, possibly refining generative models to help users with proofs.
 
 ### Example(s)
 
