@@ -1,7 +1,7 @@
 [TriCera](https://github.com/uuverifiers/tricera) [1] is an automated, open-source verification
 tool for C programs based on the concept of Constrained Horn Clauses (CHCs). In order to handle programs operating on heap, TriCera applies a novel theory of heaps [2], which enables the tool to hand off most of the required heap reasoning directly to the underlying CHC solver.
 
-TriCera has a [web interface](http://logicrunch.it.uu.se:4096/~zafer/tricera/) with many examples.
+TriCera has a [web interface](https://eldarica.org/tricera/) with many examples.
 
 ## What inputs are supported?
 A large subset of C (2011), extended with features that are useful for verification.
@@ -29,16 +29,20 @@ TriCera uses Eldarica as its main CHC solver by default; however, any CHC solver
 ## What is the tool’s URL?
 https://github.com/uuverifiers/tricera
 
-TriCera also has a [web interface](http://logicrunch.it.uu.se:4096/~zafer/tricera/).
+TriCera also has a [web interface](https://eldarica.org/tricera/).
 
-## Example(s)
-Many examples can be found on TriCera's [web interface](http://logicrunch.it.uu.se:4096/~zafer/tricera/).
+## Examples
+Many examples can be found on TriCera's [web interface](https://eldarica.org/tricera/). Please note that the web interface currently does not display inferred contracts.
 
 There are also [slides available online](https://fmcad.org/FMCAD22/presentations/13%20-%20Reachability%20and%20safety%20verification/05_esen.pdf) about TriCera from [1].
 
-[An example](http://logicrunch.it.uu.se:4096/~zafer/tricera/?ex=recursive%2Ftakeuchi) about contract inference on the web interface (use options uncheck `-abstract:off` and check `-acsl` to see the inferred function contract annotations in ACSL).
+- [An example](https://eldarica.org/tricera/?ex=contracts%2Ftakeuchi) on contract inference.
+- [Another example](https://eldarica.org/tricera/?ex=simple%2Floop) on invariant inference.
 
-[Another example](http://logicrunch.it.uu.se:4096/~zafer/tricera/?ex=simple%2Floop) on invariant inference (check `-acsl` and `-inv` options).
+While these examples can be explored online, the `-acsl` and `-inv` options (used to view inferred 
+ACSL annotations and invariants) are currently only available when running TriCera 
+from the command line. Support for these options is also planned to be added to 
+the web interface in a future update.  
 
 ## Other relevant information
 TriCera uses the currently non-standard _theory of heaps_ [2] in its output CHCs. The external tool [heap2array](https://github.com/zafer-esen/heap2array) can be used to translate its output to a standard one that uses the theory of arrays. This allows other CHC solvers that do not support the theory of heaps to be used by TriCera.
