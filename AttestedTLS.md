@@ -1,9 +1,10 @@
-# Formal Verification of Attested TLS for Confidential Computing
+# Formal Verification of Attested TLS Protocols for Confidential Computing
 
 ### Short description of the challenge
 * Formally specify and verify the protocols combining [TLS 1.3](https://www.rfc-editor.org/rfc/rfc8446.html) and remote attestation for Confidential Computing use cases
 
 ### Research team/s involved (or communities)
+* [IETF SEAL](https://datatracker.ietf.org/wg/seal/about/)
 * [IRTF UFMRG](https://datatracker.ietf.org/group/ufmrg/about/)
 * [IETF RATS](https://datatracker.ietf.org/wg/rats/about/)
 * [IETF TLS](https://datatracker.ietf.org/wg/tls/about/)
@@ -39,7 +40,8 @@ Confidential Computing (CC) workload may refer to, for example, a container in V
 
 ### Other relevant information (external links, references, etc.)
 * Papers
-  * [Attested TLS](https://www.researchgate.net/publication/385384309_Towards_Validation_of_TLS_13_Formal_Model_and_Vulnerabilities_in_Intel's_RA-TLS_Protocol)
+  * [Pre-handshake attestation](https://www.researchgate.net/publication/385384309_Towards_Validation_of_TLS_13_Formal_Model_and_Vulnerabilities_in_Intel's_RA-TLS_Protocol)
+  * [Intra-handshake attestation](https://www.usenix.org/conference/atc25/presentation/weinhold)
   * [Attestation in Arm CCA and Intel TDX](https://www.researchgate.net/publication/375592777_Formal_Specification_and_Verification_of_Architecturally-defined_Attestation_Mechanisms_in_Arm_CCA_and_Intel_TDX)
 * [Code](https://github.com/CCC-Attestation/formal-spec-TEE)
 * Internet-Drafts
