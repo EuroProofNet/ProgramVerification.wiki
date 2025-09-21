@@ -11,14 +11,14 @@ OCaml, specifications in [GOSPEL (Generic Ocaml SPEcification Language)](https:/
 OCaml
 
 ### What properties can be verified?
-
+Cameleer is able to verify functional correctness of an OCaml program, according to a given specification in GOSPEL, including termination. 
 
 ### What are the tool’s main techniques for the supported (input, property) pairs?
 
 ### What external tools are used? (e.g., compilers, SMT solvers)
 
   * Why3
-  * Gospel
+  * GOSPEL
 
 ### What is the tool’s URL?
 
