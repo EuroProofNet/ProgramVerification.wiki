@@ -14,11 +14,17 @@ OCaml
 Cameleer is able to verify functional correctness of an OCaml program, according to a given specification in GOSPEL, including termination. 
 
 ### What are the tool’s main techniques for the supported (input, property) pairs?
+Cameleer translates a given GOSPEL-annotated OCaml program and translates it into an equivalent implementation in WhyML, the programming and specification language of the Why3 tool.
+
+Cameleer can also be used to reason about higher-order functions and control effects with handlers, which are OCaml features missing from the Why3 framework. In such cases, the Cameleer back-end works by translating the mentioned features to WhyML programs that Why3 can handle. In particular, it uses defunctionalization to convert general higher-order functions (with effects) into equivalent first-order implementations. For the case of higher-order iteration functions (e.g., fold_left, iter, etc.), Cameleer provides a custom mechanism that generates a first-order step-by-step cursor that works exactly as the higher-order iterator. The user only provides GOSPEL specification for the higher-order iteration, which is also transformed to fit with the generated cursor (i.e., the user does not even know about the generated first-order implementation). Finally, to reason about control effects handlers, Cameleer features a combination of defunctionalization and clever use of WhyML exceptions to encode such features in WhyML.
+
+At an experimental level, we have recently [extended Cameleer](https://arxiv.org/abs/2412.14894) to be able to translate selected OCaml programs into the [Viper](https://www.pm.inf.ethz.ch/research/viper.html) verification language. This allows one to reason about OCaml programs that manipulate dynamic memory.
 
 ### What external tools are used? (e.g., compilers, SMT solvers)
 
   * Why3
   * GOSPEL
+  * Viper
 
 ### What is the tool’s URL?
 
