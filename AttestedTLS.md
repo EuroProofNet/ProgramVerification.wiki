@@ -14,7 +14,7 @@
 * [GlobalPlatform](https://globalplatform.org/) 
 * GIF TRE Open Suite at [The Global Alliance for Genomics and Health (GA4GH)](https://www.ga4gh.org/)
 * Data Security Work Stream (DSWS) at [The Global Alliance for Genomics and Health (GA4GH)](https://www.ga4gh.org/)
-* [GENXT](https://www.genxt.network/)
+* [GENXT](https://www.genxt.network/), Cocos AI, Pacific Analytics, JetBrains, Nebius, ELIXIR Europe, GA4GH
 * Industrial partners at Arm, Linaro, Huawei, Siemens, Intuit, Intel, Nokia, ...
 * Researchers at TU Dresden, University of Applied Sciences Bonn-Rhein-Sieg, Aalto University, University of Turku, ...
 * Team Lead: [Muhammad Usama Sardar](https://tu-dresden.de/ing/informatik/sya/se/die-professur/beschaeftigte/muhammad-usama-sardar)
