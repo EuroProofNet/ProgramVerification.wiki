@@ -8,8 +8,13 @@ Large Language Models (LLMs) have revolutionized programming by enabling develop
 
 ### Open problems related to the challenge
 
-We can use
+There are two problems in this challenge:
+- There is not enough training data for automating the development of formal specification of systems.
+- Further refinements of programs by IA are not guaranteed to be equivalent.
 
+### Proposed solutions
+- Refining existing models to deal with formal languages. We propose Maude, a rewriting engine, and Dafny, a theorem prover, as starting point.
+- Using a formal verification and the corresponding AST as basis for programs that can be later modified by LLMs.
 
 ### Techniques and technologies related to the challenge
 
