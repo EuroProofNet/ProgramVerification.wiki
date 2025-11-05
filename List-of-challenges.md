@@ -15,7 +15,7 @@ Explanation of "Status":
 | [Attested TLS](https://github.com/EuroProofNet/ProgramVerification/wiki/AttestedTLS)    | IETF, IRTF, CCC, GA4GH, GENXT, ...  | Symbolic security analysis | Active |
 | [Proof scores](https://github.com/EuroProofNet/ProgramVerification/wiki/Challenges-identified-for-proof-scores) | [FADoSS](https://maude.ucm.es/fadoss/), [Ogata lab](https://www.jaist.ac.jp/~ogata/lab/) | Interactive theorem proving | Active |
 | [Reasoning with laws](https://arxiv.org/abs/2503.09129)    | [Barcelona Group on Pure and Applied Proof Theory](https://www.ub.edu/prooftheory/author/joost-j.-joosten/)  |     Natural language, logic, proofs, AI                                                                                                                                                                                                                                                                                                                                                                     | Active |
-| [IA integration](https://github.com/EuroProofNet/ProgramVerification/wiki/IA-integration) | [FADoSS](https://maude.ucm.es/fadoss/) | Maude specification | Active |
+| [IA integration](https://github.com/EuroProofNet/ProgramVerification/wiki/IA-integration) | [FADoSS](https://maude.ucm.es/fadoss/) | Maude specifications | Active |
 
 ## Research oriented challenges
 We provide here pointers to other websites describing verification challenges
