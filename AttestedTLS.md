@@ -4,7 +4,7 @@
 * Formally specify and verify the protocols combining [TLS 1.3](https://www.rfc-editor.org/rfc/rfc8446.html) and remote attestation for Confidential Computing use cases
 
 ### Research team/s involved (or communities)
-* [IETF SEAL](https://datatracker.ietf.org/wg/seal/about/)
+* [IETF SEAT](https://datatracker.ietf.org/wg/seat/about/) (formerly [IETF SEAL](https://datatracker.ietf.org/wg/seal/about/))
 * [IRTF UFMRG](https://datatracker.ietf.org/group/ufmrg/about/)
 * [IETF RATS](https://datatracker.ietf.org/wg/rats/about/)
 * [IETF TLS](https://datatracker.ietf.org/wg/tls/about/)
@@ -53,10 +53,10 @@ Confidential Computing (CC) workload may refer to, for example, a container in V
   * [Pre-handshake attestation](https://www.researchgate.net/publication/385384309_Towards_Validation_of_TLS_13_Formal_Model_and_Vulnerabilities_in_Intel's_RA-TLS_Protocol)
   * [Intra-handshake attestation](https://www.usenix.org/conference/atc25/presentation/weinhold)
   * [Attestation in Arm CCA and Intel TDX](https://www.researchgate.net/publication/375592777_Formal_Specification_and_Verification_of_Architecturally-defined_Attestation_Mechanisms_in_Arm_CCA_and_Intel_TDX)
-* [Code](https://github.com/CCC-Attestation/formal-spec-TEE)
+* [Code](https://github.com/CCC-Attestation/formal-spec-id-crisis)
 * Internet-Drafts
   * [TLS-attest](https://datatracker.ietf.org/doc/draft-fossati-tls-attestation/) 
   * [Using exported authenticators](https://datatracker.ietf.org/doc/draft-fossati-tls-exported-attestation/) ([Latest editor's version](https://tls-attestation.github.io/exported-attestation/draft-fossati-tls-exported-attestation.html))
 * [Description](https://mailarchive.ietf.org/arch/msg/tls/Jx_yPoYWMIKaqXmPsytKZBDq23o/) of discovered impersonation/diversion attacks
 * [Recent tutorial](https://www.researchgate.net/publication/390121641_Presentation_Attested_TLS_Fundamentals) at IETF 122
-* [Some recent slides, videos etc.](https://github.com/CCC-Attestation/formal-spec-KBS?tab=readme-ov-file#upcoming-and-recent-talks-and-research-visits)
+* [Some recent slides, videos etc.](https://github.com/CCC-Attestation/formal-spec-id-crisis?tab=readme-ov-file#upcoming-and-recent-talks-and-research-visits)
