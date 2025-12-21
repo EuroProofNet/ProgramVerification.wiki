@@ -2,8 +2,10 @@
 
 ### Short description of the challenge
 * Formally specify and verify the protocols combining [TLS 1.3](https://www.rfc-editor.org/rfc/rfc8446.html) and remote attestation for Confidential Computing use cases
+* Most recent [paper](https://www.researchgate.net/publication/398839141_Identity_Crisis_in_Confidential_Computing_Formal_Analysis_of_Attested_TLS) and [artifacts](https://github.com/CCC-Attestation/formal-spec-id-crisis)
 
 ### Research team/s involved (or communities)
+* Team Lead/contact: [Muhammad Usama Sardar](https://tu-dresden.de/ing/informatik/sya/se/die-professur/beschaeftigte/muhammad-usama-sardar)
 * [IETF SEAT](https://datatracker.ietf.org/wg/seat/about/) (formerly [IETF SEAL](https://datatracker.ietf.org/wg/seal/about/))
 * [IRTF UFMRG](https://datatracker.ietf.org/group/ufmrg/about/)
 * [IETF RATS](https://datatracker.ietf.org/wg/rats/about/)
@@ -17,7 +19,7 @@
 * [GENXT](https://www.genxt.network/), Cocos AI, Pacific Analytics, JetBrains, Nebius, ELIXIR Europe, GA4GH
 * Industrial partners at Arm, Linaro, Huawei, Siemens, Intuit, Intel, Nokia, ...
 * Researchers at TU Dresden, University of Applied Sciences Bonn-Rhein-Sieg, Aalto University, University of Turku, ...
-* Team Lead: [Muhammad Usama Sardar](https://tu-dresden.de/ing/informatik/sya/se/die-professur/beschaeftigte/muhammad-usama-sardar)
+
 
 <!--- * [IETF WIMSE](https://datatracker.ietf.org/wg/wimse/about/) --->
 
@@ -35,6 +37,7 @@ Confidential Computing (CC) workload may refer to, for example, a container in V
 4. How to *augment* authentication with attestation rather than *replacing* authentication with attestation? 
 5. What does "freshness" mean for highly dynamic and long-lived workloads?
 6. How to verify the Verifier?
+7. How to bootstrap trust in the system?
 
 ### Techniques and technologies related to the challenge
 - Symbolic security analysis 
@@ -50,13 +53,21 @@ Confidential Computing (CC) workload may refer to, for example, a container in V
   * [Validation of TLS 1.3 Key Schedule](https://www.researchgate.net/publication/396245726_Perspicuity_of_Attestation_Mechanisms_in_Confidential_Computing_Validation_of_TLS_13_Key_Schedule)
   * [General Approach](https://www.researchgate.net/publication/396593308_Perspicuity_of_Attestation_Mechanisms_in_Confidential_Computing_General_Approach)
 * Papers
+  * [Identity crisis](https://www.researchgate.net/publication/398839141_Identity_Crisis_in_Confidential_Computing_Formal_Analysis_of_Attested_TLS)
   * [Pre-handshake attestation](https://www.researchgate.net/publication/385384309_Towards_Validation_of_TLS_13_Formal_Model_and_Vulnerabilities_in_Intel's_RA-TLS_Protocol)
   * [Intra-handshake attestation](https://www.usenix.org/conference/atc25/presentation/weinhold)
   * [Attestation in Arm CCA and Intel TDX](https://www.researchgate.net/publication/375592777_Formal_Specification_and_Verification_of_Architecturally-defined_Attestation_Mechanisms_in_Arm_CCA_and_Intel_TDX)
-* [Code](https://github.com/CCC-Attestation/formal-spec-id-crisis)
+
+* Code
+  * [Identity crisis](https://github.com/CCC-Attestation/formal-spec-id-crisis)
+  * [Attestation in Arm CCA and Intel TDX](https://github.com/CCC-Attestation/formal-spec-TEE)
+
 * Internet-Drafts
   * [TLS-attest](https://datatracker.ietf.org/doc/draft-fossati-tls-attestation/) 
-  * [Using exported authenticators](https://datatracker.ietf.org/doc/draft-fossati-tls-exported-attestation/) ([Latest editor's version](https://tls-attestation.github.io/exported-attestation/draft-fossati-tls-exported-attestation.html))
-* [Description](https://mailarchive.ietf.org/arch/msg/tls/Jx_yPoYWMIKaqXmPsytKZBDq23o/) of discovered impersonation/diversion attacks
+    * [Informal description](https://mailarchive.ietf.org/arch/msg/tls/Jx_yPoYWMIKaqXmPsytKZBDq23o/) of discovered impersonation/diversion attacks
+    * [Formal analysis](https://github.com/CCC-Attestation/formal-spec-id-crisis) that discovered vulnerabilities in this proposal
+  * [Using exported authenticators](https://datatracker.ietf.org/doc/draft-fossati-seat-expat/) ([Latest editor's version](https://tls-attestation.github.io/exported-attestation/draft-fossati-seat-expat.html))
+  * [Security considerations of RATS](https://datatracker.ietf.org/doc/draft-sardar-rats-sec-cons/)
+
 * [Recent tutorial](https://www.researchgate.net/publication/390121641_Presentation_Attested_TLS_Fundamentals) at IETF 122
 * [Some recent slides, videos etc.](https://github.com/CCC-Attestation/formal-spec-id-crisis?tab=readme-ov-file#upcoming-and-recent-talks-and-research-visits)
