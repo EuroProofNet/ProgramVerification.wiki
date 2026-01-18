@@ -67,7 +67,9 @@ Confidential Computing (CC) workload may refer to, for example, a container in V
     * [Informal description](https://mailarchive.ietf.org/arch/msg/tls/Jx_yPoYWMIKaqXmPsytKZBDq23o/) of discovered impersonation/diversion attacks
     * [Formal analysis](https://github.com/CCC-Attestation/formal-spec-id-crisis) that discovered vulnerabilities in this proposal
   * [Using exported authenticators](https://datatracker.ietf.org/doc/draft-fossati-seat-expat/) ([Latest editor's version](https://tls-attestation.github.io/exported-attestation/draft-fossati-seat-expat.html))
+  * [Intra- vs. post-handshake attestation](https://datatracker.ietf.org/doc/draft-usama-seat-intra-vs-post/) ([Latest editor's version](https://muhammad-usama-sardar.github.io/seat-intra-vs-post/draft-usama-seat-intra-vs-post.html))
   * [Security considerations of RATS](https://datatracker.ietf.org/doc/draft-sardar-rats-sec-cons/)
+
 
 * [Recent tutorial](https://www.researchgate.net/publication/390121641_Presentation_Attested_TLS_Fundamentals) at IETF 122
 * [Some recent slides, videos etc.](https://github.com/CCC-Attestation/formal-spec-id-crisis?tab=readme-ov-file#upcoming-and-recent-talks-and-research-visits)
