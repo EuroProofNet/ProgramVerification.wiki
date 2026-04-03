@@ -6,19 +6,26 @@
 
 ### Research team/s involved (or communities)
 * Team Lead/contact: [Muhammad Usama Sardar](https://tu-dresden.de/ing/informatik/sya/se/die-professur/beschaeftigte/muhammad-usama-sardar)
-* [IETF SEAT](https://datatracker.ietf.org/wg/seat/about/) (formerly [IETF SEAL](https://datatracker.ietf.org/wg/seal/about/))
-* [IRTF UFMRG](https://datatracker.ietf.org/group/ufmrg/about/)
-* [IETF RATS](https://datatracker.ietf.org/wg/rats/about/)
-* [IETF TLS](https://datatracker.ietf.org/wg/tls/about/)
-* [CCC Attestation SIG](https://github.com/CCC-Attestation)
-* [CCC TAC](https://github.com/confidential-computing/governance/tree/main/TAC/Meetings)
-* [Open Compute Project (OCP) Security](https://www.opencompute.org/wiki/Security)
-* [GlobalPlatform](https://globalplatform.org/) 
-* GIF TRE Open Suite at [The Global Alliance for Genomics and Health (GA4GH)](https://www.ga4gh.org/)
-* Data Security Work Stream (DSWS) at [The Global Alliance for Genomics and Health (GA4GH)](https://www.ga4gh.org/)
-* [GENXT](https://www.genxt.network/), Cocos AI, Pacific Analytics, JetBrains, Nebius, ELIXIR Europe, GA4GH
+* [Internet Engineering Task Force (IETF)](https://www.ietf.org/)
+  * [IETF SEAT](https://datatracker.ietf.org/wg/seat/about/) (formerly [IETF SEAL](https://datatracker.ietf.org/wg/seal/about/))
+  * [IETF RATS](https://datatracker.ietf.org/wg/rats/about/)
+  * [IETF TLS](https://datatracker.ietf.org/wg/tls/about/)
+* [Internet Research Task Force (IRTF)](https://www.irtf.org/)
+  * [IRTF UFMRG](https://datatracker.ietf.org/group/ufmrg/about/)
+  * [IRTF CFRG](https://datatracker.ietf.org/rg/cfrg/about/)
+* [Confidential Computing Consortium (CCC)](https://confidentialcomputing.io/)
+  * [CCC Attestation SIG](https://github.com/CCC-Attestation)
+  * [CCC TAC](https://github.com/confidential-computing/governance/tree/main/TAC/Meetings)
+* [Open Compute Project (OCP)](https://www.opencompute.org/)
+  * [OCP Security](https://www.opencompute.org/wiki/Security)
+* [GlobalPlatform](https://globalplatform.org/)
+* [Global Alliance for Genomics and Health (GA4GH)](https://www.ga4gh.org/)
+  * [GIF TRE Open Suite](https://www.ga4gh.org/what-we-do/ga4gh-implementation-forum/gif-projects/tre-open-suite/)
+  * [Data Security Work Stream (DSWS)](https://www.ga4gh.org/work_stream/data-security/)
+* ELIXIR Europe
+* [GENXT](https://www.genxt.network/), Cocos AI, Pacific Analytics, JetBrains, Nebius
 * Industrial partners at Arm, Linaro, Huawei, Siemens, Intuit, Intel, Nokia, ...
-* Researchers at TU Dresden, University of Applied Sciences Bonn-Rhein-Sieg, Aalto University, University of Turku, ...
+* Researchers at TU Dresden, Universität der Bundeswehr München, Aalto University, University of Turku, ...
 
 
 <!--- * [IETF WIMSE](https://datatracker.ietf.org/wg/wimse/about/) --->
@@ -39,13 +46,15 @@ Confidential Computing (CC) workload may refer to, for example, a container in V
 6. How to verify the Verifier?
 7. How to bootstrap trust in the system?
 
+Further questions in this [proposal](https://www.researchgate.net/publication/403474373_Proposed_RG_Confidential_AI)
+
 ### Techniques and technologies related to the challenge
 - Symbolic security analysis 
 - Architecturally-defined attestation
 - TLS 1.3
 - Confidential Computing
 
-### Example(s)
+<!--- ### Example(s)  --->
 
 ### Other relevant information (external links, references, etc.)
 * Latest Pre-prints
@@ -63,9 +72,10 @@ Confidential Computing (CC) workload may refer to, for example, a container in V
   * [Attestation in Arm CCA and Intel TDX](https://github.com/CCC-Attestation/formal-spec-TEE)
 
 * Internet-Drafts
-  * [TLS-attest](https://datatracker.ietf.org/doc/draft-fossati-tls-attestation/) 
+  * [TLS-attest](https://www.ietf.org/archive/id/draft-fossati-tls-attestation-09.html) 
     * [Informal description](https://mailarchive.ietf.org/arch/msg/tls/Jx_yPoYWMIKaqXmPsytKZBDq23o/) of discovered impersonation/diversion attacks
     * [Formal analysis](https://github.com/CCC-Attestation/formal-spec-id-crisis) that discovered vulnerabilities in this proposal
+    * Expoited in [BadRAM](https://badram.eu/), [wiretap.fail](https://wiretap.fail/) and [TEE.fail](https://tee.fail/)
   * [Using exported authenticators](https://datatracker.ietf.org/doc/draft-fossati-seat-expat/) ([Latest editor's version](https://tls-attestation.github.io/exported-attestation/draft-fossati-seat-expat.html))
   * [Intra- vs. post-handshake attestation](https://datatracker.ietf.org/doc/draft-usama-seat-intra-vs-post/) ([Latest editor's version](https://muhammad-usama-sardar.github.io/seat-intra-vs-post/draft-usama-seat-intra-vs-post.html))
   * [Security considerations of RATS](https://datatracker.ietf.org/doc/draft-sardar-rats-sec-cons/)
@@ -73,3 +83,20 @@ Confidential Computing (CC) workload may refer to, for example, a container in V
 
 * [Recent tutorial](https://www.researchgate.net/publication/390121641_Presentation_Attested_TLS_Fundamentals) at IETF 122
 * [Some recent slides, videos etc.](https://github.com/CCC-Attestation/formal-spec-id-crisis?tab=readme-ov-file#upcoming-and-recent-talks-and-research-visits)
+
+
+***
+
+
+## Relay Attacks in Intra-handshake Attestation
+* Disclosure to [mailing lists](https://github.com/CCC-Attestation/formal-spec-KBS/wiki/MailingLists)
+* Some [recent talks](https://github.com/CCC-Attestation/formal-spec-KBS?tab=readme-ov-file#upcoming-and-recent-talks-and-research-visits)
+
+### Detailed vulnerability disclosure timeline
+
+- initial disclosure to vendor: 07 Oct, 2025
+- acknowledgement by vendor: 14 Dec, 2025
+- [public announcement](https://web.archive.org/web/20260227160554/https://www.ultraviolet.rs/blog/tee-tls-privacy/) by vendor: 27 Feb, 2026
+- [security advisory issued](https://github.com/ultravioletrs/cocos/security/advisories/GHSA-vfgg-mvxx-mgg7): 23 March, 2026 [**Severity = HIGH (7.8/10)**]
+- CVE published [CVE-2026-33697](https://www.cve.org/CVERecord?id=CVE-2026-33697) ([NIST database](https://nvd.nist.gov/vuln/detail/CVE-2026-33697)): 26 March, 2026 [**Severity = HIGH (7.5/10)**]
+***
