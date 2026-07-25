@@ -1,8 +1,35 @@
 # Formal Analysis and Verification of Attested TLS Protocols for Confidential Computing
 
 ### Short description of the challenge
-* Formally specify and verify the protocols combining [TLS 1.3](https://www.rfc-editor.org/rfc/rfc8446.html) and remote attestation for Confidential Computing use cases
-* Most recent [paper](https://www.researchgate.net/publication/398839141_Identity_Crisis_in_Confidential_Computing_Formal_Analysis_of_Attested_TLS) and [artifacts](https://github.com/CCC-Attestation/formal-spec-id-crisis)
+* Formally specify and verify the protocols combining [TLS 1.3](https://datatracker.ietf.org/doc/rfc9846/) and remote attestation for Confidential Computing use cases
+* [CVE-2026-33697](https://www.cve.org/CVERecord?id=CVE-2026-33697) of CVSS 7.5 (high-severity)
+* 3 more CVEs of CVSS 9.1 (critical-severity) and 2 more CVEs of CVSS 7.5 (high-severity) under responsible disclosure
+* Most recent [paper](https://www.researchgate.net/publication/408219182_Intra-handshakefail_CVE-2026-33697_High-severity_CVE_in_Attested_TLS), [artifacts](https://github.com/muhammad-usama-sardar/intra-handshake.fail) and [slides+recordings](https://github.com/muhammad-usama-sardar/intra-handshake.fail#upcoming-and-recent-talks-and-research-visits)
+
+#### In the News
+- [The Register](https://www.theregister.com/security/2026/07/04/confidential-computings-trust-mechanism-is-broken-the-fix-may-not-exist/5266056)
+- (Japanese) [BlackHatNewsTokyo](https://blackhatnews.tokyo/archives/119915)
+- (Several languages) [Hackernoon](https://hackernoon.com/attested-tls-was-supposed-to-be-the-last-trust-boundary-it-isnt-formal-methods-show-how)
+- [Apple podcast](https://podcasts.apple.com/eg/podcast/attested-tls-was-supposed-to-be-the-last-trust/id1698517643?i=1000776623286)
+- [Information Security News](https://meterpreter.org/attested-tls-vulnerability-cve-2026-33697/)
+- [TheNextGenTechInsider](https://thenextgentechinsider.com/pulse/critical-flaw-discovered-in-confidential-computing-attestation-protocols)
+- [DailySecurityReview](https://dailysecurityreview.com/resources/cve-2026-33697-attested-tls-relay-flaw-hits-whatsapp-cocos-ai/)
+- [SC World](https://www.scworld.com/brief/confidential-computings-remote-attestation-protocol-may-have-fundamental-flaw)
+- [01 Quantum](https://blogs.groupware.org.uk/01-Quantum-Inc/the-handshake-that-cant-keep-its-promise-why-confidential-computings-flaw-changes-the-data-sovereignty-conversation/)
+- (Russian) [Security Lab](https://www.securitylab.ru/news/574545.php)
+- (German) [blogspan](https://www.blogspan.net/confidential-computing-attestierung-relay-luecke/)
+- (Chinese) [Sina](https://finance.sina.cn/tech/2026-07-04/detail-inifscxt9953361.d.html)
+- [data4biz](https://data4biz.com/articles/una-falla-rompe-la-fiducia-del-confidential-computing)
+- (Russian) [ITSec](https://www.itsec.ru/news/issledovateli-nashli-kriticheskuyu-uyazvimost-v-attested-tls)
+- (Chinese) [smzdm](https://post.smzdm.com/p/a82ol990/)
+- (Chinese) [donews](https://www.donews.com/news/detail/4/6621022.html)
+- (Chinese) [ifeng](https://i.ifeng.com/c/8uUfy0PMmqE)
+- [dugganusa](https://www.dugganusa.com/post/confidential-computing-s-whole-pitch-is-trust-the-proof-not-the-cloud-two-years-of-formal-verifi)
+- [dugganusa repo](https://github.com/pduggusa/dugganusa-ietf/tree/main/cve-2026-33697-attestation)
+- (Chinese) [csdn](https://blog.csdn.net/weixin_42376192/category_13096766.html)
+- [osintsights](https://osintsights.com/confidential-computing-flaws-expose-trust-risks)
+- (Turkish) [hardwaremania](https://hardwaremania.com/haber/arastirma-attested-tls-confidential-computing-icin-zayif-kaliyor/)
+- [akber](https://akber.com/sovereignty-in-the-cloud-is-an-illusion/)
 
 ### Research team/s involved (or communities)
 * Team Lead/contact: [Muhammad Usama Sardar](https://tu-dresden.de/ing/informatik/sya/se/die-professur/beschaeftigte/muhammad-usama-sardar)
@@ -31,7 +58,7 @@
 <!--- * [IETF WIMSE](https://datatracker.ietf.org/wg/wimse/about/) --->
 
 ### Main issues / open problems related to the challenge
-The main challenge is the extraction of the attested TLS protocol to be formalized, as all the vendors (including Intel, Arm, AMD and IBM) describe the protocols informally. The main issue is that the protocols are either unspecified (leading to security through _obscurity_), or if specified, they fall in at least one of the following: 
+The main challenge is the extraction of the attested TLS protocol to be formalized, as all the vendors (including Intel, Arm, AMD, IBM, and Nvidia) describe the protocols informally. The main issue is that the protocols are either unspecified (leading to security through _obscurity_), or if specified, they fall in at least one of the following: 
 - Issue 1: Incomplete specs (e.g., see [here](https://community.intel.com/t5/Intel-Software-Guard-Extensions/Missing-specification-documents-for-TDX/m-p/1527218))
 - Issue 2: Vague and outdated specs (e.g., see [here](https://community.intel.com/t5/Intel-Software-Guard-Extensions/index-1-in-tdxtcbcomponents/m-p/1520194))
 
@@ -57,19 +84,12 @@ Further questions in this [proposal](https://www.researchgate.net/publication/40
 <!--- ### Example(s)  --->
 
 ### Other relevant information (external links, references, etc.)
-* Latest Pre-prints
-  * [Technical Concepts](https://www.researchgate.net/publication/396199290_Perspicuity_of_Attestation_Mechanisms_in_Confidential_Computing_Technical_Concepts)
-  * [Validation of TLS 1.3 Key Schedule](https://www.researchgate.net/publication/396245726_Perspicuity_of_Attestation_Mechanisms_in_Confidential_Computing_Validation_of_TLS_13_Key_Schedule)
-  * [General Approach](https://www.researchgate.net/publication/396593308_Perspicuity_of_Attestation_Mechanisms_in_Confidential_Computing_General_Approach)
-* Papers
-  * [Identity crisis](https://www.researchgate.net/publication/398839141_Identity_Crisis_in_Confidential_Computing_Formal_Analysis_of_Attested_TLS)
+* Foundational Papers
+  * Intra-handshake.fail: [ESORICS'26 Paper](https://www.researchgate.net/publication/408219182_Intra-handshakefail_CVE-2026-33697_High-severity_CVE_in_Attested_TLS), [code](https://github.com/muhammad-usama-sardar/intra-handshake.fail) and [slides+recordings](https://github.com/muhammad-usama-sardar/intra-handshake.fail#upcoming-and-recent-talks-and-research-visits)
+  * Identity crisis: [AsiaCCS'26 Paper](https://www.researchgate.net/publication/398839141_Identity_Crisis_in_Confidential_Computing_Formal_Analysis_of_Attested_TLS), [code](https://github.com/CCC-Attestation/formal-spec-id-crisis) and [slides+recordings](https://github.com/CCC-Attestation/formal-spec-id-crisis#upcoming-and-recent-talks-and-research-visits)
   * [Pre-handshake attestation](https://www.researchgate.net/publication/385384309_Towards_Validation_of_TLS_13_Formal_Model_and_Vulnerabilities_in_Intel's_RA-TLS_Protocol)
   * [Intra-handshake attestation](https://www.usenix.org/conference/atc25/presentation/weinhold)
-  * [Attestation in Arm CCA and Intel TDX](https://www.researchgate.net/publication/375592777_Formal_Specification_and_Verification_of_Architecturally-defined_Attestation_Mechanisms_in_Arm_CCA_and_Intel_TDX)
-
-* Code
-  * [Identity crisis](https://github.com/CCC-Attestation/formal-spec-id-crisis)
-  * [Attestation in Arm CCA and Intel TDX](https://github.com/CCC-Attestation/formal-spec-TEE)
+  * Attestation in Arm CCA and Intel TDX: [Paper](https://www.researchgate.net/publication/375592777_Formal_Specification_and_Verification_of_Architecturally-defined_Attestation_Mechanisms_in_Arm_CCA_and_Intel_TDX), [code](https://github.com/CCC-Attestation/formal-spec-TEE) and [slides+recordings](https://github.com/CCC-Attestation/formal-spec-TEE#talks-and-research-visits)
 
 * Internet-Drafts
   * [TLS-attest](https://www.ietf.org/archive/id/draft-fossati-tls-attestation-09.html) 
@@ -80,17 +100,15 @@ Further questions in this [proposal](https://www.researchgate.net/publication/40
   * [Intra- vs. post-handshake attestation](https://datatracker.ietf.org/doc/draft-usama-seat-intra-vs-post/) ([Latest editor's version](https://muhammad-usama-sardar.github.io/seat-intra-vs-post/draft-usama-seat-intra-vs-post.html))
   * [Security considerations of RATS](https://datatracker.ietf.org/doc/draft-sardar-rats-sec-cons/)
 
-
-* [Recent tutorial](https://www.researchgate.net/publication/390121641_Presentation_Attested_TLS_Fundamentals) at IETF 122
-* [Some recent slides, videos etc.](https://github.com/CCC-Attestation/formal-spec-id-crisis?tab=readme-ov-file#upcoming-and-recent-talks-and-research-visits)
+* [Some recent slides, videos etc.](https://github.com/muhammad-usama-sardar/intra-handshake.fail#upcoming-and-recent-talks-and-research-visits)
 
 
 ***
 
 
 ## Relay Attacks in Intra-handshake Attestation
-* Disclosure to [mailing lists](https://github.com/CCC-Attestation/formal-spec-KBS/wiki/MailingLists)
-* Some [recent talks](https://github.com/CCC-Attestation/formal-spec-KBS?tab=readme-ov-file#upcoming-and-recent-talks-and-research-visits)
+* Disclosure to [mailing lists](https://github.com/muhammad-usama-sardar/intra-handshake.fail#community-service)
+* Some [recent talks](https://github.com/muhammad-usama-sardar/intra-handshake.fail#upcoming-and-recent-talks-and-research-visits)
 
 ### Detailed vulnerability disclosure timeline
 
