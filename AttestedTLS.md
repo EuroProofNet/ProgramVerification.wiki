@@ -2,9 +2,15 @@
 
 ### Short description of the challenge
 * Formally specify and verify the protocols combining [TLS 1.3](https://datatracker.ietf.org/doc/rfc9846/) and remote attestation for Confidential Computing use cases
+* Most recent [paper](https://www.researchgate.net/publication/408219182_Intra-handshakefail_CVE-2026-33697_High-severity_CVE_in_Attested_TLS), [artifacts](https://github.com/muhammad-usama-sardar/intra-handshake.fail) and [slides+recordings](https://github.com/muhammad-usama-sardar/intra-handshake.fail#upcoming-and-recent-talks-and-research-visits)
+
+#### Impact
+* [Security advisory](https://github.com/ultravioletrs/cocos/security/advisories/GHSA-vfgg-mvxx-mgg7) of CVSS 7.8
 * [CVE-2026-33697](https://www.cve.org/CVERecord?id=CVE-2026-33697) of CVSS 7.5 (high-severity)
 * 3 more CVEs of CVSS 9.1 (critical-severity) and 2 more CVEs of CVSS 7.5 (high-severity) under responsible disclosure
-* Most recent [paper](https://www.researchgate.net/publication/408219182_Intra-handshakefail_CVE-2026-33697_High-severity_CVE_in_Attested_TLS), [artifacts](https://github.com/muhammad-usama-sardar/intra-handshake.fail) and [slides+recordings](https://github.com/muhammad-usama-sardar/intra-handshake.fail#upcoming-and-recent-talks-and-research-visits)
+* Vulnerable draft [draft-fossati-tls-attestation](https://datatracker.ietf.org/doc/draft-fossati-tls-attestation/10/) withdrawn by authors
+* [CCC Proof-of-concept](https://github.com/ccc-attestation/attested-tls-poc) declared [vulnerable to relay attacks](https://github.com/CCC-Attestation/attested-tls-poc/pull/58) and archived
+
 
 #### In the News
 - [The Register](https://www.theregister.com/security/2026/07/04/confidential-computings-trust-mechanism-is-broken-the-fix-may-not-exist/5266056)
@@ -116,5 +122,9 @@ Further questions in this [proposal](https://www.researchgate.net/publication/40
 - acknowledgement by vendor: 14 Dec, 2025
 - [public announcement](https://web.archive.org/web/20260227160554/https://www.ultraviolet.rs/blog/tee-tls-privacy/) by vendor: 27 Feb, 2026
 - [security advisory issued](https://github.com/ultravioletrs/cocos/security/advisories/GHSA-vfgg-mvxx-mgg7): 23 March, 2026 [**Severity = HIGH (7.8/10)**]
-- CVE published [CVE-2026-33697](https://www.cve.org/CVERecord?id=CVE-2026-33697) ([NIST database](https://nvd.nist.gov/vuln/detail/CVE-2026-33697)): 26 March, 2026 [**Severity = HIGH (7.5/10)**]
+- CVE published [CVE-2026-33697](https://www.cve.org/CVERecord?id=CVE-2026-33697): 26 March, 2026 [**Severity = HIGH (7.5/10)**]
 ***
+- [CCC Proof-of-concept](https://github.com/ccc-attestation/attested-tls-poc) declared [vulnerable to relay attacks](https://github.com/CCC-Attestation/attested-tls-poc/pull/58): 17 July, 2026
+- [CCC Proof-of-concept](https://github.com/ccc-attestation/attested-tls-poc) archived: 22 July, 2026
+***
+- Vulnerable draft [draft-fossati-tls-attestation](https://datatracker.ietf.org/doc/draft-fossati-tls-attestation/10/) withdrawn by authors:  23 July, 2026
