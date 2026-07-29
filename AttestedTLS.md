@@ -5,12 +5,12 @@
 * Most recent [paper](https://www.researchgate.net/publication/408219182_Intra-handshakefail_CVE-2026-33697_High-severity_CVE_in_Attested_TLS), [artifacts](https://github.com/muhammad-usama-sardar/intra-handshake.fail) and [slides+recordings](https://github.com/muhammad-usama-sardar/intra-handshake.fail#upcoming-and-recent-talks-and-research-visits)
 
 #### Impact
-* [Security advisory](https://github.com/ultravioletrs/cocos/security/advisories/GHSA-vfgg-mvxx-mgg7) of CVSS 7.8
-* [CVE-2026-33697](https://www.cve.org/CVERecord?id=CVE-2026-33697) of CVSS 7.5 (high-severity)
-* 3 more CVEs of CVSS 9.1 (critical-severity) and 2 more CVEs of CVSS 7.5 (high-severity) under responsible disclosure
+* [Security advisory](https://github.com/ultravioletrs/cocos/security/advisories/GHSA-vfgg-mvxx-mgg7) of **CVSS 7.8**
+* [CVE-2026-33697](https://www.cve.org/CVERecord?id=CVE-2026-33697) of **CVSS 7.5** (high-severity)
+* 3 more CVEs of **CVSS 9.1** (critical-severity) and 2 more CVEs of **CVSS 7.5** (high-severity) under responsible disclosure
 * Vulnerable draft [draft-fossati-tls-attestation](https://datatracker.ietf.org/doc/draft-fossati-tls-attestation/10/) withdrawn by authors
 * [CCC Proof-of-concept](https://github.com/ccc-attestation/attested-tls-poc) declared [vulnerable to relay attacks](https://github.com/CCC-Attestation/attested-tls-poc/pull/58) and archived
-
+* Edgeless Systems published [security advisory](https://github.com/edgelesssys/contrast/security/advisories/GHSA-hjgc-jc5v-fw7h) [Severity = HIGH (**CVSS 7.4**)]
 
 #### In the News
 - [The Register](https://www.theregister.com/security/2026/07/04/confidential-computings-trust-mechanism-is-broken-the-fix-may-not-exist/5266056)
@@ -128,3 +128,5 @@ Further questions in this [proposal](https://www.researchgate.net/publication/40
 - [CCC Proof-of-concept](https://github.com/ccc-attestation/attested-tls-poc) archived: 22 July, 2026
 ***
 - Vulnerable draft [draft-fossati-tls-attestation](https://datatracker.ietf.org/doc/draft-fossati-tls-attestation/10/) withdrawn by authors:  23 July, 2026
+***
+- Edgeless Systems published [security advisory](https://github.com/edgelesssys/contrast/security/advisories/GHSA-hjgc-jc5v-fw7h): 29 July, 2026 [**Severity = HIGH (CVSS 7.4)**]
