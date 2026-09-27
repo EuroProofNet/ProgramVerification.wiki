@@ -1,9 +1,39 @@
 # Formal Analysis and Verification of Attested TLS Protocols for Confidential Computing
 
-### Short description of the challenge
+## Short description of the challenge
 * Formally specify and verify the protocols combining [TLS 1.3](https://datatracker.ietf.org/doc/rfc9846/) and remote attestation for Confidential Computing use cases
-* Most recent [paper](https://www.researchgate.net/publication/408219182_Intra-handshakefail_CVE-2026-33697_High-severity_CVE_in_Attested_TLS), [artifacts](https://github.com/muhammad-usama-sardar/intra-handshake.fail) and [slides+recordings](https://github.com/muhammad-usama-sardar/intra-handshake.fail#upcoming-and-recent-talks-and-research-visits)
+* Most recent [paper](https://www.researchgate.net/publication/414529199_EarlyAttestationBleed_Three_Critical-severity_Vulnerabilities_of_CVSS_90_in_Confidential_Computing)
+* Another recent [paper](https://www.researchgate.net/publication/408219182_Intra-handshakefail_CVE-2026-33697_High-severity_CVE_in_Attested_TLS), [artifacts](https://github.com/muhammad-usama-sardar/intra-handshake.fail) and [slides+recordings](https://github.com/muhammad-usama-sardar/intra-handshake.fail#upcoming-and-recent-talks-and-research-visits)
 
+### [EarlyAttestationBleed](https://www.researchgate.net/publication/414529199_EarlyAttestationBleed_Three_Critical-severity_Vulnerabilities_of_CVSS_90_in_Confidential_Computing)
+EarlyAttestationBleed presents a formal analysis together with regression tests of the broader attestation ecosystem and discovered three critical-severity vulnerabilities in implementations of early attestation:
+
+* Ultraviolet Cocos AI in TDX path resulting in [CVE-2026-92701](https://www.cve.org/CVERecord?id=CVE-2026-92701) of CVSS 9.1
+
+* Ultraviolet Cocos AI in SEV-SNP path resulting in [CVE-2026-92702](https://www.cve.org/CVERecord?id=CVE-2026-92702) of CVSS 9.1
+
+* Edgeless Systems Contrast in policies resulting in [GHSA-m2qg-wrxv-h898](https://github.com/edgelesssys/contrast/security/advisories/GHSA-m2qg-wrxv-h898) of CVSS 9.0-10.0
+
+#### In the News
+- (German) [Cybersecurity news (CVE-2026-92701)](https://cybersecurity-news.de/cve-2026-92701-trusted-execution-environments-0-8-2/)
+- (German) [Cybersecurity news (CVE-2026-92702)](https://cybersecurity-news.de/cve-2026-92702-cocos-ai-0-8-2/)
+- (Chinese) [Security 114](https://www.anquan114.com/archives/7429)
+- (Chinese) [KK says security](https://mp.weixin.qq.com/s/31Glxqr6ofHylTyrtNsuaQ)
+- (Chinese) [Safe Meow Station](mp.weixin.qq.com/s/REtESPngXemSro0hjIZyxw)
+- (Chinese) [Digital World Information](https://mp.weixin.qq.com/s/864dwIXF5IY04q7ig4uBwg)
+- (Chinese) [Shusei Consulting](https://mp.weixin.qq.com/s/864dwIXF5IY04q7ig4uBwg)
+- [Freenode](https://freenode.net/digest/518)
+- [Flashbots](https://collective.flashbots.net/t/earlyattestationbleed-paper-review/6054)
+- (Japanese) [Rich & Wise with Socrates and Plato](https://www.rich-wise.co.jp/cve-info/cve-2026-92701-intel-tdx%E3%81%AE%E8%84%86%E5%BC%B1%E6%80%A7%E3%81%AB%E3%82%88%E3%82%8A%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E5%AF%BE%E7%AD%96%E3%82%92%E8%AC%9B%E3%81%98%E3%82%8B/)
+- [OpenCVE (CVE-2026-92701)](https://app.opencve.io/cve/CVE-2026-92701)
+- [OpenCVE (CVE-2026-92702)](https://app.opencve.io/cve/CVE-2026-92702)
+- CIRCL's [vulnerability.circl.lu (CVE-2026-92701)](https://vulnerability.circl.lu/vuln/CVE-2026-92701)
+- CIRCL's [vulnerability.circl.lu (CVE-2026-92702)](https://vulnerability.circl.lu/vuln/CVE-2026-92702)
+- GCVE's [db.gcve.eu (CVE-2026-92701)](https://db.gcve.eu/vuln/cve-2026-92701)
+- GCVE's [db.gcve.eu (CVE-2026-92702)](https://db.gcve.eu/vuln/cve-2026-92702)
+
+
+### [Intra-handshake.fail](https://www.researchgate.net/publication/408219182_Intra-handshakefail_CVE-2026-33697_High-severity_CVE_in_Attested_TLS)
 #### Impact
 * [Security advisory](https://github.com/ultravioletrs/cocos/security/advisories/GHSA-vfgg-mvxx-mgg7) of **CVSS 7.8**
 * [CVE-2026-33697](https://www.cve.org/CVERecord?id=CVE-2026-33697) of **CVSS 7.5** (high-severity)
