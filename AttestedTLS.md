@@ -2,8 +2,73 @@
 
 ## Short description of the challenge
 * Formally specify and verify the protocols combining [TLS 1.3](https://datatracker.ietf.org/doc/rfc9846/) and remote attestation for Confidential Computing use cases
-* Most recent [paper](https://www.researchgate.net/publication/414529199_EarlyAttestationBleed_Three_Critical-severity_Vulnerabilities_of_CVSS_90_in_Confidential_Computing)
-* Another recent [paper](https://www.researchgate.net/publication/408219182_Intra-handshakefail_CVE-2026-33697_High-severity_CVE_in_Attested_TLS), [artifacts](https://github.com/muhammad-usama-sardar/intra-handshake.fail) and [slides+recordings](https://github.com/muhammad-usama-sardar/intra-handshake.fail#upcoming-and-recent-talks-and-research-visits)
+* Most recent paper: [EarlyAttestationTschüss (EAT)](https://www.researchgate.net/publication/417343302_EarlyAttestationTschuss_EAT)
+* Another recent paper: [EarlyAttestationBleed](https://www.researchgate.net/publication/414529199_EarlyAttestationBleed_Three_Critical-severity_Vulnerabilities_of_CVSS_90_in_Confidential_Computing)
+* Recent published paper: [Intra-handshake.fail](https://www.researchgate.net/publication/408219182_Intra-handshakefail_CVE-2026-33697_High-severity_CVE_in_Attested_TLS), [artifacts](https://github.com/muhammad-usama-sardar/intra-handshake.fail) and [slides+recordings](https://github.com/muhammad-usama-sardar/intra-handshake.fail#upcoming-and-recent-talks-and-research-visits)
+
+### [EarlyAttestationTschüss (EAT)](https://www.researchgate.net/publication/417343302_EarlyAttestationTschuss_EAT)
+EarlyAttestationTschüss resulted in the following CVEs demonstrating **relay** and **diversion** attacks against early attestation implementations/deployments:
+
+- [CVE-2026-100835](https://www.cve.org/CVERecord?id=CVE-2026-100835) of CVSS 9.1 against Edgeless Systems Contrast
+- [CVE-2026-112377](https://www.cve.org/CVERecord?id=CVE-2026-112377) of CVSS 9.1 against CCC Attestation SIG
+- [CVE-2026-108362](https://www.cve.org/CVERecord?id=CVE-2026-108362) of CVSS 9.1 against Privasys
+- [CVE-2026-108265](https://www.cve.org/CVERecord?id=CVE-2026-108265) of CVSS 9.1 against Privasys
+- [CVE-2026-108266](https://www.cve.org/CVERecord?id=CVE-2026-108266) of CVSS 9.1 against Privasys
+- [CVE-2026-108267](https://www.cve.org/CVERecord?id=CVE-2026-108267) of CVSS 9.1 against Privasys
+- [CVE-2026-108268](https://www.cve.org/CVERecord?id=CVE-2026-108268) of CVSS 9.1 against Privasys
+- [CVE-2026-108269](https://www.cve.org/CVERecord?id=CVE-2026-108269) of CVSS 9.1 against Privasys
+- [CVE-2026-119344](https://www.cve.org/CVERecord?id=CVE-2026-119344) of CVSS 9.1 against Cocos AI
+
+#### In the News
+> ##### CVE-2026-100835 
+> ##### CVE-2026-108362
+> 
+> 
+> - [datasafetimes](https://datasafetimes.com/topic/vulnerabilities/cvss-9-1-privasys-ra-tls-clients-0-11-0-fixes/)
+> - [firewallchronicle](https://firewallchronicle.com/topic/vulnerabilities/privasys-ra-tls-clients-identity-validation-flaw/)
+> - [Phish Herald](https://phishherald.com/topic/vulnerabilities/orgs-face-impersonation-risk-privasys-ra-tls/)
+> 
+> ##### CVE-2026-108265
+> 
+> 
+> - [circuitobserver](https://circuitobserver.com/section/vulnerabilities/9-1-cve-allows-relay-attack-on-privasys-enclave/)
+> - [techwirebeat](https://techwirebeat.com/topic/vulnerabilities/organisations-at-risk-privasys-sgx-apps-face/)
+> 
+> ##### CVE-2026-108266
+> 
+> 
+> - [honeypotdaily](https://honeypotdaily.com/category/vulnerabilities/can-attackers-impersonate-privasys-rustls/)
+> - [techsecobserver](https://techsecobserver.com/section/vulnerabilities/privasys-rustls-v0-8-1-patches-cve-2026-108266-to/)
+> - [techsecheadlines](https://techsecheadlines.com/section/vulnerabilities/privasys-rustls-ra-tls-binding-flaw-cve-2026/)
+> - [cloudsecpulse](https://cloudsecpulse.com/c/vulnerabilities/orgs-at-risk-critical-privasys-rustls-bug/)
+> - [datasaferadar](https://datasaferadar.com/section/vulnerabilities/privasys-rustls-quote-relay-flaw-bypasses/)
+> 
+> ##### CVE-2026-108267
+> 
+> 
+> 
+> - [vectorupdate](https://vectorupdate.com/news/vulnerabilities/update-privasys-go-to-v0-5-1-to-stop-attackers/)
+> - [cloudsecpulse](https://cloudsecpulse.com/c/vulnerabilities/privasys-go-flaw-lets-attackers-relay-attestation/)
+> - [redteamtribune](https://redteamtribune.com/topic/vulnerabilities/privasys-go-quote-relay-bug-bypasses-attestation/)
+> - [darkwebdispatch](https://darkwebdispatch.com/topic/vulnerabilities/patch-privasys-go-before-v0-5-1-to-block-critical/)
+> 
+> ##### CVE-2026-108268
+> 
+> 
+> - [vulnpost](https://vulnpost.com/news/vulnerabilities/privasys-enclave-os-tls-quote-relay-bug-bypasses/)
+> - [malwarechronicle](https://malwarechronicle.com/category/vulnerabilities/update-privasys-enclave-os-now-to-block-critical/)
+> - [bitshieldnews](https://bitshieldnews.com/section/vulnerabilities/9-1-cvss-privasys-enclave-os-critical-flaw/)
+> 
+> ##### CVE-2026-108269
+> 
+> 
+> - [cloudsecpulse](https://cloudsecpulse.com/c/vulnerabilities/organizations-at-risk-critical-privasys-ra-tls/)
+> - [vulnpost](https://vulnpost.com/news/vulnerabilities/privasys-ra-tls-relay-flaw-bypasses-security-in/)
+> - [netsecobserver](https://netsecobserver.com/news/vulnerabilities/privasys-ra-tls-critical-relay-vulnerability/)
+> - [datasafetimes](https://datasafetimes.com/topic/vulnerabilities/cvss-9-1-privasys-ra-tls-clients-0-5-0-vulnerable/)
+> - [sandboxgazette](https://sandboxgazette.com/c/vulnerabilities/how-privasys-ra-tls-clients-let-attackers-spoof/)
+> - [cloudsecpulse](https://cloudsecpulse.com/c/vulnerabilities/organizations-at-risk-critical-privasys-ra-tls/)
+> - [redteamlog](https://redteamlog.com/category/vulnerabilities/privasys-ra-tls-fixes-enclave-session-binding/)
 
 ### [EarlyAttestationBleed](https://www.researchgate.net/publication/414529199_EarlyAttestationBleed_Three_Critical-severity_Vulnerabilities_of_CVSS_90_in_Confidential_Computing)
 EarlyAttestationBleed presents a formal analysis together with regression tests of the broader attestation ecosystem and discovered three critical-severity vulnerabilities in implementations of early attestation:
@@ -85,6 +150,7 @@ EarlyAttestationBleed presents a formal analysis together with regression tests 
 * [Global Alliance for Genomics and Health (GA4GH)](https://www.ga4gh.org/)
   * [GIF TRE Open Suite](https://www.ga4gh.org/what-we-do/ga4gh-implementation-forum/gif-projects/tre-open-suite/)
   * [Data Security Work Stream (DSWS)](https://www.ga4gh.org/work_stream/data-security/)
+* [Agentic AI Foundation](https://aaif.io/)
 * ELIXIR Europe
 * [GENXT](https://www.genxt.network/), Cocos AI, Pacific Analytics, JetBrains, Nebius
 * Industrial partners at Arm, Linaro, Huawei, Siemens, Intuit, Intel, Nokia, ...
@@ -142,7 +208,7 @@ Further questions in this [proposal](https://www.researchgate.net/publication/40
 ***
 
 
-## Relay Attacks in Intra-handshake Attestation
+## Relay Attacks in Early (Intra-handshake) Attestation
 * Disclosure to [mailing lists](https://github.com/muhammad-usama-sardar/intra-handshake.fail#community-service)
 * Some [recent talks](https://github.com/muhammad-usama-sardar/intra-handshake.fail#upcoming-and-recent-talks-and-research-visits)
 
